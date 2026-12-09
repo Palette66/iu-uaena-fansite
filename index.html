@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IU · UAENA | 李知恩粉丝应援站</title>
+  <meta name="description" content="IU（李知恩 / 아이유）非官方粉丝应援站：音乐编年史、代表作品与歌词手账、UAENA 演唱会应援指南与粉丝留言墙。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="IU UAENA 应援站首页">
+        <span class="brand-mark">IU · UAENA</span>
+        <span class="brand-sub">Lee Ji-eun Tribute</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="主导航">
+        <a href="#chronicle" class="nav-link">艺术编年史</a>
+        <a href="#discography" class="nav-link">音乐手账</a>
+        <a href="#support-guide" class="nav-link">应援手册</a>
+        <a href="#message-wall" class="nav-link">UAENA 留言墙</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="ike-btn" id="header-ike-btn" aria-pressed="false">
+          <span class="ike-orb" aria-hidden="true"></span>
+          <span>点亮 I-KE</span>
+        </button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="展开导航菜单" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="hero-eyebrow">SINCE 2008.09.18 · FOR UAENA</p>
+            <h1 class="hero-title">
+              花开之时，与知恩同行
+              <span class="hero-korean">아이유와 유애나의 모든 계절을 기록하다</span>
+            </h1>
+            <p class="hero-desc">
+              从清澈木吉他弹唱的《迷儿》，到照亮整座体育场的《LILAC》与《Love wins all》。这里是一座献给李知恩与全球 UAENA 的静谧花园——收藏旋律、整理应援、写下跨越四季的心意。
+            </p>
+            <div class="hero-actions">
+              <a href="#message-wall" class="btn btn-primary">写下应援寄语</a>
+              <a href="#discography" class="btn btn-secondary">翻阅歌词手账</a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <figure class="hero-frame" style="margin: 0;">
+              <img src="assets/hero-lilac.jpg" alt="丁香花海中的原声木吉他与金色舞台微光" />
+              <figcaption class="hero-caption">
+                <span>LILAC · The Golden Hour</span>
+                <span>“라일락 꽃이 질 때쯤, 다시 만나요”</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Live Milestones -->
+        <div class="milestones" aria-label="纪念日与应援统计">
+          <div class="milestone-strip">
+            <div class="milestone-item">
+              <span class="milestone-label">出道至今陪伴</span>
+              <span class="milestone-value" id="days-since-debut">—</span>
+              <span class="milestone-note">2008 年 9 月 18 日至今</span>
+            </div>
+            <div class="milestone-item">
+              <span class="milestone-label">距离下次生日</span>
+              <span class="milestone-value" id="days-to-birthday">—</span>
+              <span class="milestone-note">5 月 16 日 · Happy IU Day</span>
+            </div>
+            <div class="milestone-item">
+              <span class="milestone-label">距离出道纪念日</span>
+              <span class="milestone-value" id="days-to-anniversary">—</span>
+              <span class="milestone-note">9 月 18 日 · Debut Anniversary</span>
+            </div>
+            <button type="button" class="milestone-item milestone-cheer" id="cheer-card-btn" style="border-top:none;border-bottom:none;border-left:none;text-align:left;">
+              <span class="milestone-label">点击点亮 I-KE 应援灯</span>
+              <span class="milestone-value" id="ike-cheer-count">18,918</span>
+              <span class="milestone-note" id="ike-cheer-hint">为知恩送出一束荧光梨绿</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Artist Profile & Era Chronicle -->
+    <section class="section section-tinted" id="chronicle">
+      <div class="container reveal">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">CHRONICLE</p>
+            <h2 class="section-title">关于知恩 · 艺术编年史</h2>
+          </div>
+          <p class="section-lead">
+            既是细腻真诚的词曲创作者，也是在银幕上留下深刻余韵的演员。按时间篇章重温她的每一次蜕变。
+          </p>
+        </div>
+
+        <div class="profile-layout">
+          <aside class="profile-card">
+            <h3 class="profile-name">李知恩 · IU</h3>
+            <p class="profile-alias">이지은 / Lee Ji-eun / 아이유</p>
+            <ul class="profile-facts">
+              <li><span>出生日期</span><span>1993.05.16</span></li>
+              <li><span>出道日期</span><span>2008.09.18</span></li>
+              <li><span>所属社</span><span>EDAM Entertainment</span></li>
+              <li><span>粉丝名</span><span>UAENA (유애나)</span></li>
+              <li><span>官方应援棒</span><span>I-KE (아이크)</span></li>
+              <li><span>代表身份</span><span>歌手 · 词曲创作人 · 演员</span></li>
+            </ul>
+            <blockquote class="profile-quote">
+              “即使偶尔觉得自己微不足道，在彼此眼中我们始终是最闪耀的存在。”
+            </blockquote>
+          </aside>
+
+          <div class="era-panel">
+            <div class="era-tabs" role="tablist" aria-label="IU 艺术时期">
+              <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-era="era1">2008–2010 初绽</button>
+              <button type="button" class="tab-btn" role="tab" aria-selected="false" data-era="era2">2011–2016 蜕变</button>
+              <button type="button" class="tab-btn" role="tab" aria-selected="false" data-era="era3">2017–2021 黄金时代</button>
+              <button type="button" class="tab-btn" role="tab" aria-selected="false" data-era="era4">2022–至今 巡演与新章</button>
+            </div>
+            <div id="era-content" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Discography & Lyrics Notebook -->
+    <section class="section" id="discography">
+      <div class="container reveal">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">DISCOGRAPHY &amp; LYRICS</p>
+            <h2 class="section-title">代表作品与歌词手账</h2>
+          </div>
+          <p class="section-lead">
+            点击任意曲目即可在左侧手账中翻开韩中双语歌词摘录，也可以为最打动你的旋律点亮收藏。
+          </p>
+        </div>
+
+        <div class="discography-top">
+          <aside class="vinyl-feature" aria-live="polite">
+            <img src="assets/vinyl-discography.jpg" alt="淡紫色黑胶唱片、复古耳机与手写乐谱" />
+            <div class="vinyl-body">
+              <span class="lyric-badge" id="lyric-mood">深夜治愈</span>
+              <h3 class="lyric-track-name" id="lyric-title">夜信 (Through the Night)</h3>
+              <p class="lyric-album-meta" id="lyric-meta">밤편지 · 2017 · 《Palette》先行曲</p>
+              <p class="lyric-quote-kr" id="lyric-kr">이 밤 그날의 반딧불을 당신의 창 가까이 보낼게요</p>
+              <p class="lyric-quote-zh" id="lyric-zh">“今夜我会将那日的萤火虫，悄悄送到你的窗边。”</p>
+              <p class="lyric-note" id="lyric-note">用极简原声吉他与轻声呢喃写就的晚安信，成为无数 UAENA 深夜单曲循环的温柔港湾。</p>
+            </div>
+          </aside>
+
+          <div>
+            <div class="filter-bar" role="group" aria-label="按氛围筛选歌曲">
+              <button type="button" class="tab-btn is-active" data-mood="all">全部曲目</button>
+              <button type="button" class="tab-btn" data-mood="spring">春日温柔</button>
+              <button type="button" class="tab-btn" data-mood="healing">深夜治愈</button>
+              <button type="button" class="tab-btn" data-mood="stage">舞台燃曲</button>
+            </div>
+            <div class="track-grid" id="track-grid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- UAENA Support Guide -->
+    <section class="section section-tinted" id="support-guide">
+      <div class="container reveal">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">UAENA GUIDE</p>
+            <h2 class="section-title">UAENA 应援手册</h2>
+          </div>
+          <p class="section-lead">
+            从应援色色值到经典舞台口号，带上 I-KE，在人海里汇成一片温柔的星海。
+          </p>
+        </div>
+
+        <div class="guide-grid">
+          <div class="guide-photo-card">
+            <img src="assets/ike-lightstick.jpg" alt="散发光芒的 I-KE 应援棒、丁香花枝与演唱会票根" />
+            <div class="uaena-meaning">
+              <h3>UAENA (유애나) 的含义</h3>
+              <p style="margin: 0; font-size: 14px; color: var(--ink-secondary);">
+                由英语与韩语柔和拼合而成，象征知恩与粉丝彼此双向奔赴、互相珍视的爱意。
+              </p>
+              <div class="uaena-parts">
+                <div class="uaena-part">
+                  <strong>U</strong>
+                  <span>You · 你</span>
+                </div>
+                <div class="uaena-part">
+                  <strong>AE</strong>
+                  <span>爱 (애) · 爱意</span>
+                </div>
+                <div class="uaena-part">
+                  <strong>NA</strong>
+                  <span>我 (나) · 自己</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="guide-stack">
+            <div class="guide-card">
+              <h3>代表色板（点击复制色值）</h3>
+              <div class="color-swatches">
+                <button type="button" class="swatch-btn" data-hex="#C8A2C8">
+                  <span class="swatch-chip" style="background: #C8A2C8;"></span>
+                  <span class="swatch-name">丁香紫</span>
+                  <span class="swatch-hex">#C8A2C8</span>
+                </button>
+                <button type="button" class="swatch-btn" data-hex="#C9E265">
+                  <span class="swatch-chip" style="background: #C9E265;"></span>
+                  <span class="swatch-name">I-KE 荧光梨绿</span>
+                  <span class="swatch-hex">#C9E265</span>
+                </button>
+                <button type="button" class="swatch-btn" data-hex="#6A4A82">
+                  <span class="swatch-chip" style="background: #6A4A82;"></span>
+                  <span class="swatch-name">夜信深紫</span>
+                  <span class="swatch-hex">#6A4A82</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="guide-card">
+              <h3>经典舞台应援口号</h3>
+              <div class="fanchant-tabs" role="tablist" aria-label="选择应援口号歌曲">
+                <button type="button" class="tab-btn is-active" data-chant="blueming">Blueming</button>
+                <button type="button" class="tab-btn" data-chant="lilac">LILAC</button>
+                <button type="button" class="tab-btn" data-chant="goodday">好日子 Good Day</button>
+              </div>
+              <div class="fanchant-box" id="fanchant-box" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- UAENA Message Wall -->
+    <section class="section" id="message-wall">
+      <div class="container reveal">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">MESSAGE WALL</p>
+            <h2 class="section-title">UAENA 应援留言墙</h2>
+          </div>
+          <p class="section-lead">
+            把想对知恩说的话留在这里。你的留言会保存在本地浏览器中，随时回来都能看到。
+          </p>
+        </div>
+
+        <div class="wall-layout">
+          <div class="wall-form-card">
+            <h3>写给知恩的一封短笺</h3>
+            <p class="wall-form-sub">记录你最爱的一首歌、一场难忘的演出或一句祝福。</p>
+            <form id="message-form">
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="msg-author">UAENA 昵称</label>
+                  <input id="msg-author" name="author" type="text" maxlength="20" placeholder="例如：星海里的米粒" required />
+                </div>
+                <div class="form-field">
+                  <label for="msg-city">所在城市</label>
+                  <input id="msg-city" name="city" type="text" maxlength="16" placeholder="例如：上海 / 首尔" />
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="msg-song">最爱的 IU 歌曲</label>
+                <select id="msg-song" name="song">
+                  <option value="夜信 (Through the Night)">夜信 (Through the Night)</option>
+                  <option value="LILAC">LILAC</option>
+                  <option value="Blueming">Blueming</option>
+                  <option value="Love wins all">Love wins all</option>
+                  <option value="Palette">Palette</option>
+                  <option value="Celebrity">Celebrity</option>
+                  <option value="好日子 (Good Day)">好日子 (Good Day)</option>
+                  <option value="Holssi">Holssi</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="msg-body">应援寄语</label>
+                <textarea id="msg-body" name="body" maxlength="240" placeholder="愿知恩永远健康、自由歌唱，我们会在下一场花开时重逢。" required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;">发布应援留言</button>
+            </form>
+          </div>
+
+          <div class="wall-messages" id="wall-messages" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">IU · UAENA 李知恩粉丝应援站</div>
+        <p class="footer-note">非官方粉丝自发制作的应援纪念页面 · Made with love for IU &amp; UAENA</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.youtube.com/@dlwlrma" target="_blank" rel="noopener noreferrer">YouTube 官方频道</a>
+        <a href="https://www.instagram.com/dlwlrma/" target="_blank" rel="noopener noreferrer">Instagram @dlwlrma</a>
+        <a href="http://www.edam-ent.com/" target="_blank" rel="noopener noreferrer">EDAM Entertainment</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
